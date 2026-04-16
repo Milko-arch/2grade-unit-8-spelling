@@ -8,7 +8,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Bubblegum+Sans&family=Fredoka+ One&display=swap" rel="stylesheet">
+    <!-- Cambio de fuentes a Quicksand -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --p-color: #6366f1;
@@ -17,7 +18,7 @@
         }
 
         body {
-            font-family: 'Outfit', sans-serif;
+            font-family: 'Quicksand', sans-serif;
             background-color: var(--bg-color);
             overflow-x: hidden;
             user-select: none;
@@ -26,8 +27,8 @@
             min-height: 100vh;
         }
         
-        .font-game { font-family: 'Bubblegum Sans', cursive; }
-        .font-bold-game { font-family: 'Fredoka One', cursive; }
+        .font-game { font-family: 'Quicksand', sans-serif; font-weight: 500; }
+        .font-bold-game { font-family: 'Quicksand', sans-serif; font-weight: 700; }
 
         .btn-bounce {
             transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -149,7 +150,7 @@
         <section id="learn-section" class="hidden w-full">
             <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6 max-w-6xl mx-auto" id="learn-grid"></div>
             <div id="autoplay-container" class="mt-12 flex justify-center w-full">
-                <button id="autoplay-btn" onclick="startAutoLearn()" class="px-8 py-4 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-3xl font-bold-game text-2xl btn-bounce flex items-center gap-3">
+                <button id="autoplay-btn" onclick="startAutoLearn()" class="px-8 py-4 bg-gradient-r from-indigo-500 to-purple-600 text-white rounded-3xl font-bold-game text-2xl btn-bounce flex items-center gap-3">
                     <span id="autoplay-icon">▶️</span> <span id="autoplay-text">AUTO-PLAY LESSON</span>
                 </button>
             </div>
